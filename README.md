@@ -2,3 +2,9 @@
 
 - Zharik Natalia Mahecha Castillo
 - Grupo:1
+- ## Diagrama de contexto
+![img.png](img.png)
+
+
+
+
