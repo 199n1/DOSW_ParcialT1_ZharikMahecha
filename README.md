@@ -24,3 +24,15 @@
 - Interfaz intuitiva
 - Responsive
 - La aplicacion web debe tener los colores azul y amarillo
+
+## Punto 4
+![img_1.png](img_1.png)
+
+
+## Punto 5
+![img_2.png](img_2.png)
+![img_3.png](img_3.png)
+![img_4.png](img_4.png)
+![img_5.png](img_5.png)
+![img_6.png](img_6.png)
+
